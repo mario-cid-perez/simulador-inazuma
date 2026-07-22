@@ -1,0 +1,11 @@
+vulpeen - 72 - fuego - delantero
+cinquini - 71 - fuego - delantero
+lean - 72 - fuego - mediocentro
+wolfe - 71 - montaña - mediocentro
+julia - 72 - fuego - mediocentro
+bay - 70 - montaña - mediocentro
+reina - 72 - fuego - defensa
+hurley - 70 - aire - defensa
+rubu - 71 - montaña - defensa
+tsync - 72 - fuego - defensa
+quentin - 74 - fuego - portero

@@ -1,0 +1,11 @@
+Lucian - 72 - bosque - delantero
+Nelly - 71 - fuego - delantero
+Beta - 70 - aire - delantero
+Kakehashi - 69 - aire - mediocentro
+Cedric - 72 - bosque - mediocentro
+Izanami - 71 - bosque - mediocentro
+Ruelle - 72 - bosque - defensa
+Tom Gato - 72 - bosque - defensa
+Oleander - 70 - montaña - defensa
+Marisol - 73 - fuego - defensa
+Preston - 72 - bosque - portero

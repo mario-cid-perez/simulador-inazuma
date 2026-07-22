@@ -1,0 +1,11 @@
+nathan oscuro - 73 - aire - delantero
+tadeo - 73 - bosque - delantero
+Riza - 72 - aire - delantero
+orion - 71 - aire - mediocentro
+neith - 71 - bosque - mediocentro
+hera - 70 - fuego - mediocentro
+hades - 72 - aire - defensa
+hephestus - 70 - fuego - defensa
+patricia - 71 - bosque - defensa
+medusa - 71 - bosque - defensa
+astro - 71 - bosque - portero

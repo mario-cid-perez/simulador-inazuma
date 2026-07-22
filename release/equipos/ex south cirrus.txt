@@ -1,0 +1,11 @@
+bachira - 74 - aire - delantero
+raika - 77 - fuego - defensa
+elliot - 76 - bosque - delantero
+lean - 69 - fuego - mediocentro
+jannus - 70 - bosque - mediocentro
+roma - 67 - montaña - mediocentro
+rhine - 65 - aire - defensa
+kiriya - 69 - bosque - defensa
+judge - 67 - bosque - defensa
+wanli - 65 - montaña - defensa
+samguk - 73 - fuego - portero

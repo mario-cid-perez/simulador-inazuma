@@ -1,0 +1,11 @@
+hector - 70 - montaña - delantero
+kaburo - 68 - aire - delantero
+willy - 78 - bosque - delantero
+snio - 69 - aire - mediocentro
+melvil - 70 - fuego - mediocentro
+krueger - 65 - bosque - mediocentro
+zughe - 66 - aire - mediocentro
+samford - 66 - bosque - defensa
+saphire - 65 - aire - defensa
+jose costa - 66 - aire - defensa
+ahab - 73 - aire - portero

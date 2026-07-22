@@ -1,0 +1,14 @@
+Rodina - 71 - aire - delantero
+Erwin - 72 - montaña - delantero
+Paolo - 72 - bosque - delantero
+Byron - 71 - bosque - mediocentro
+Zhau - 72 - montaña - mediocentro
+Makil - 71 - aire - mediocentro
+Victor - 72 - montaña - defensa
+Jenny - 71 - aire - defensa
+Alice - 70 - bosque - defensa
+Grotley - 71 - aire - portero
+Goran - 69 - fuego - portero
+Yuri - 70 - bosque - defensa
+Roland - 70 - bosque - mediocentro
+Kasim - 71 - aire - mediocentro

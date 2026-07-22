@@ -1,0 +1,11 @@
+rubiera - 70 - fuego - delantero
+falco - 70 - aire - delantero
+jordan - 70 - bosque - mediocentro
+plink - 70 - aire - mediocentro
+arion - 70 - aire - mediocentro
+cerise - 50 - aire - mediocentro
+nappa - 70 - bosque - defensa
+trina - 70 - bosque - defensa
+loo - 70 - aire - defensa
+shelby - 70 - aire - defensa
+terry - 70 - aire - portero

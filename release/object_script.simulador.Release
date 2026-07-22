@@ -1,0 +1,11 @@
+release/main.o
+release/MyForm.o
+release/QtextEditStream.o
+release/partido.o
+release/jugador.o
+release/equipo.o
+release/selectteam.o
+release/pausa.o
+release/moc_MyForm.o
+release/moc_selectteam.o
+release/moc_pausa.o

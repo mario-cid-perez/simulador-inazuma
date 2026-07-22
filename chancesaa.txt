@@ -1,0 +1,4 @@
+al saltar defensa:	
+
+freno tiro sin evento 3%
+freno tiro 

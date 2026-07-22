@@ -1,0 +1,11 @@
+Blaine - 71 -aire - delantero
+Destra - 72 - montaña - delantero
+Umbren - 71 - aire - delantero
+Flora - 71 - aire - mediocentro
+Drakul - 74 - montaña - mediocentro
+Budy - 72 - montaña - mediocentro
+Cao Cao - 72 - montaña - defensa
+Castlehoven - 71 - aire - defensa
+Drexel - 72 - montaña - defensa
+Liron - 71 - aire - defensa
+Cyril Fox - 72 - montaña - portero

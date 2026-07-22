@@ -1,0 +1,11 @@
+destra - 72 - montaña - delantero
+alfa - 78 - fuego - delantero
+ozrock - 68 - aire - delantero
+aster - 72 - fuego - delantero
+grengo - 68 - montaña - mediocentro
+juleb - 72 - fuego - mediocentro
+wenel - 69 - fuego - mediocentro
+formiga - 67 - montaña - defensa
+nereo - 71 - montaña - defensa
+vicente - 70 - fuego - defensa
+marquitos - 70 - fuego - portero

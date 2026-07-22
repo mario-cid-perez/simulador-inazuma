@@ -1,0 +1,12 @@
+Lev - 70 - bosque - delantero
+Hunter - 72 - fuego - delantero
+Zanark - 72 - montaña - delantero
+Pandora - 71 - aire - mediocentro
+Code - 72 - montaña - mediocentro
+Laraya - 72 - montaña - mediocentro
+Nathan - 71 - aire - defensa
+Vinda - 72 - montaña - defensa
+Clear - 71 - aire - defensa
+Nikolai - 72 - montaña - defensa
+Nero - 72 - aire - portero
+Ving - 71 - aire - mediocentro
