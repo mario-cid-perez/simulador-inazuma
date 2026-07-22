@@ -1,1 +1,2 @@
 Codigo del simulador. El ejecutable está dentro de la carpeta release. Hay equipos de ejemplo ya hechos listos para importar como alia, chupabanquillos, dragon link o earth eleven entre otros.
+IMPORTANTE, los visuales estan incompletos, hay algunas animaciones hechas pero otras no, recomiendo activar la opción de skip de animaciones por el momento para mantener coherencia entre animaciones y texto.
