@@ -25,12 +25,14 @@ void SelectTeam::on_btnImportTeam_clicked()
         for (QListWidgetItem *i : seleccionados){
             emit equipoSeleccionadoL(i->text()); 
          }
+         for(QListWidgetItem *i : ui->equipos->selectedItems()) emit nombrarEquipoL(i->text());
     }
     else if (t=='v'){
             p.cleanV();
         for (QListWidgetItem *i : seleccionados){
             emit equipoSeleccionadoV(i->text()); 
          }
+        for(QListWidgetItem *i : ui->equipos->selectedItems()) emit nombrarEquipoV(i->text());
     }
     close();  // Cerramos el widget si quieres
 }

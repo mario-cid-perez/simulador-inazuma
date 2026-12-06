@@ -22,7 +22,6 @@ private:
     QGraphicsScene *scene;
     int anchoCampo = 400;  // horizontal
     int altoCampo = 700;   // vertical
-    int trys=0;
     QEventLoop *pausaLoop = nullptr;
     bool enPausa = false;
     public slots:
@@ -35,7 +34,8 @@ private:
         void agregarJugador(const QString &nombre, int x, int y, QColor color);
         void writeTeams();
         void crearBalon(int x, int y);
-        
+        void nombreEquipoL(const QString &name);
+        void nombreEquipoV(const QString &name);
         void pintaInicial();
 
         void togglePause();
@@ -45,7 +45,8 @@ private:
         void on_btnAddTeam_clickedV();
         void importarEquipoL(const QString &player);
         void importarEquipoV(const QString &player);
-
+    public:
+        int trys=0;
     protected:
         void closeEvent(QCloseEvent *event) override;   
 };

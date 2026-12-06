@@ -16,7 +16,7 @@ void partido::wait(int ms){
     loop.exec();
 }
 //se genera un partido
-void partido::start(QWidget *w){
+void partido::start(QWidget *w, int t){
     widget=w;
     if (comprobar()) {
         cout << "algo ha fallado" << endl;
@@ -25,6 +25,7 @@ void partido::start(QWidget *w){
     gv=0;
     gl=0;
     jugada=0;
+    if (t!=1) ++jugada;
     mediaparte=false;
     final=false;
     prevpase=false;
@@ -46,9 +47,9 @@ void partido::start(QWidget *w){
     wait(1000);
     movs.clear();
     destinos.clear();
-
+    prevpasemedio=0;
     while(jugada<90 and not final and not animCancelada){
-        
+            cout << jugada << ": ";
             decision(balon.j.getpos());
             if (boolfalta) boolfalta=false;
             if (saque) saque=false;
@@ -82,7 +83,7 @@ void partido::start(QWidget *w){
                             amarillas[it->first]++;
                             QString a=it->first;
                             cout << "amarilla para " << a.toStdString() << endl;
-                        }                        
+                        }
                     }
                     cout << endl;
                 }
@@ -143,7 +144,7 @@ void partido::decision(pos p){
     switch(p){
         case delantero:
             //en alto
-            if (balon.posicion==alto and random < getchancetirar()*balon.count) { 
+            if (balon.posicion==alto and random < getchancetirar()*balon.count+25*prevpasemedio) { 
                 jugador port= (balon.e==local)? v.getpor():l.getpor();
                 chut(balon.j,port,balon.e);
             }
@@ -198,11 +199,12 @@ void partido::decision(pos p){
                 ultimo=j;
                 disputa(balon.j,j);
             } else pasemed(balon.e);
+            prevpasemedio=0;
             break;
 
         case mediocentro:
             //probabilidad pase
-            if (random < 20*balon.count and balon.posicion==medio) pasedel(balon.e); //pase en medio
+            if (random < 20*balon.count and balon.posicion==medio) pasedel(balon.e),prevpasemedio=1; //pase en medio
             else if (random < 20*balon.count+25 and balon.posicion==medio and not prevpase) pasemed(balon.e), prevpase=true;          
             else if (random < 30 and balon.posicion==alto) pasedel(balon.e);    //pase en alto
             else if (random < 30+30 and balon.posicion==alto and not prevpase) pasemed(balon.e), prevpase=true;     
@@ -375,7 +377,7 @@ void partido::pasedel(Tequipo e){
             balon.posicion=alto;
             cambio=true;
             ++eventomed;
-        } else if (evento < getchanceEventoMedio()){ 
+        } else if (evento < getchanceEventoMedio() + getchanceSuperEventoMedio()){ 
             cout << "evento de mediocentro pase perfecto" << endl;
             balon.count+=3;
             balon.posicion=alto;
@@ -774,7 +776,7 @@ void partido::chut(jugador &j, jugador &p, Tequipo e){
             chance=100;
             cout << "superevento SUUUPERTIROO" << endl;
             ++eventodel;
-        } else if (evento < getchanceEventoDelantero()){ 
+        } else if (evento < getchanceEventoDelantero() + getchanceSuperEventoDelantero()){ 
             chance=50+chancechut(j.getmedia()-p.getmedia()+afinidad(j,p)+8);
             cout << "evento de delantero" << endl;
             ++eventodel;
@@ -845,7 +847,7 @@ void partido::chut(jugador &j, jugador &p, Tequipo e){
     //encadena
     jugador rematador=jugador();
     int veces=0;
-    while (rand()%100 < 20 and veces!=4){ 
+    while (rand()%100 < 15 and veces!=4){ 
         ++veces;
         QString name=QString::fromStdString(j.getnombre());
         if (veces!=1) name=QString::fromStdString(rematador.getnombre());
@@ -1018,7 +1020,7 @@ void partido::chancebloqueo(int &chance, jugador &j, jugador &d, int evento){
         cout << "SUPEREVENTO de defensa" << endl;
         chance=0;
         ++eventodef;
-    } else if (evento<getchanceEventoDefensa()){ //chance a ponderar
+    } else if (evento<getchanceEventoDefensa()+getchanceSuperEventoDefensa()){ //chance a ponderar
         cout << "evento de defensa" << endl;
         ++eventodef;
         chance-=chancereduction(j.getmedia(),d.getmedia()+afinidad(j,d)+8);

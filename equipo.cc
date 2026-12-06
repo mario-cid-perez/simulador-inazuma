@@ -51,3 +51,9 @@ void equipo::borrar(string &n){
     if (por.getnombre()==n) por=jugador();
 }
 
+string equipo::getname(){
+    return this->name;
+}
+void equipo::setname(string n){
+    this->name=n;
+}

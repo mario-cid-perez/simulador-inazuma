@@ -11,6 +11,7 @@ class equipo{
     vector<jugador> med;
     vector<jugador> def;
     jugador por;
+    string name="default";
     public:
         equipo();
         int rojas=0;
@@ -23,4 +24,6 @@ class equipo{
         void addDef(int media, tipo a, string n);
         void addPor(int media, tipo a, string n);
         void borrar(string &n);
+        string getname();
+        void setname(string n);
 };

@@ -64,7 +64,7 @@ class partido{
 
         static void wait(int i);
 
-        void start(QWidget *widget);
+        void start(QWidget *widget, int t);
 
         bool comprobar();
 
@@ -187,6 +187,7 @@ class partido{
         void setanimaciones(bool a);
 
     private:
+    int prevpasemedio=0;
     MyForm* myForm =nullptr;
     bool saque;
     QWidget* widget;

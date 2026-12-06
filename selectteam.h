@@ -25,6 +25,8 @@ public:
 signals:
     void equipoSeleccionadoL(const QString &equipo);  // 👈 Señal para comunicar al padre
     void equipoSeleccionadoV(const QString &equipo);
+    void nombrarEquipoV(const QString &n);
+    void nombrarEquipoL(const QString &n);
 private slots:
     void on_btnImportTeam_clicked();
     void import();

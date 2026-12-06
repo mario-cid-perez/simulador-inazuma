@@ -159,10 +159,30 @@ void MyForm::start(){
     QString seed=ui->seed->text();
     p.setseed(seed);
     p.setanimaciones(ui->animaciones->isChecked());
-    p.start(this);
     ++trys;
+    p.start(this, trys);
     cout << endl;
-    cout << "overflows guards " << trys*trys << endl;
+    string e1=p.l.getname();
+    string e2=p.v.getname();
+
+    // Crear carpeta logs si no existe
+    QDir dir;
+    if (!dir.exists("logs")) {
+        dir.mkdir("logs");
+    }
+
+    // Nombre del archivo
+    QString nombreArchivo =
+        QString::fromStdString(e1) + " vs " +
+        QString::fromStdString(e2) + ".txt";
+
+    QString destino = "logs/" + nombreArchivo;
+
+    // Copiar game_log.txt
+    QFile::remove(destino); // por si ya existe
+    if (!QFile::copy("game_log.txt", destino)) {
+        qDebug() << "Error copiando el log a:" << destino;
+    }
     //QPointF actual = posicion["samford"]->pos();
     //moverItem(posicion["samford"], QPointF(actual.x(), actual.y() + 100), 1500);
 
@@ -253,6 +273,7 @@ void MyForm::on_btnAddTeam_clickedL()
     char c='l';
     selectorVentana = new SelectTeam(nullptr,c,p);  // ⬅️ Crear ventana secundaria
     connect(selectorVentana, &SelectTeam::equipoSeleccionadoL, this, &MyForm::importarEquipoL);
+    connect(selectorVentana, &SelectTeam::nombrarEquipoL, this, &MyForm::nombreEquipoL);
     selectorVentana->setAutoFillBackground(true);
     selectorVentana->show();
 }
@@ -262,6 +283,7 @@ void MyForm::on_btnAddTeam_clickedV()
     char c='v';
     selectorVentana = new SelectTeam(nullptr,c,p);  // ⬅️ Crear ventana secundaria
     connect(selectorVentana, &SelectTeam::equipoSeleccionadoV, this, &MyForm::importarEquipoV);
+    connect(selectorVentana, &SelectTeam::nombrarEquipoV, this, &MyForm::nombreEquipoV);
     selectorVentana->setAutoFillBackground(true);
     selectorVentana->show();
 }
@@ -328,6 +350,14 @@ void MyForm::importarEquipoV(const QString &player)
     if (n=="") return;
     p.addVisitante(n.toStdString(), m.toInt(), a.toStdString(), pos.toStdString());
     p.pintaVisitante(pos,n);
+}
+
+void MyForm::nombreEquipoL(const QString &name){
+    p.l.setname(name.toStdString());
+}
+
+void MyForm::nombreEquipoV(const QString &name){
+    p.v.setname(name.toStdString());
 }
 
 void MyForm::togglePause() {
